@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Field Editor - DispatchBoard Lite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#f7f9fb",
+                      "secondary": "#515f74",
+                      "tertiary": "#1e1200",
+                      "on-tertiary-fixed-variant": "#564427",
+                      "primary": "#091426",
+                      "secondary-fixed": "#d5e3fd",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-fixed-variant": "#3a485c",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#bcc7de",
+                      "inverse-on-surface": "#eff1f3",
+                      "tertiary-container": "#35260c",
+                      "tertiary-fixed": "#fadfb8",
+                      "tertiary-fixed-dim": "#ddc39d",
+                      "on-primary-fixed": "#111c2d",
+                      "surface-container-high": "#e6e8ea",
+                      "surface-dim": "#d8dadc",
+                      "surface-container-low": "#f2f4f6",
+                      "on-primary-container": "#8590a6",
+                      "on-tertiary-fixed": "#271902",
+                      "outline-variant": "#c5c6cd",
+                      "primary-container": "#1e293b",
+                      "inverse-primary": "#bcc7de",
+                      "surface-variant": "#e0e3e5",
+                      "error": "#ba1a1a",
+                      "surface-container": "#eceef0",
+                      "on-error": "#ffffff",
+                      "outline": "#75777d",
+                      "on-secondary-container": "#57657b",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#d8e3fb",
+                      "on-primary-fixed-variant": "#3c475a",
+                      "surface-bright": "#f7f9fb",
+                      "surface-tint": "#545f73",
+                      "on-secondary-fixed": "#0d1c2f",
+                      "on-surface-variant": "#45474c",
+                      "on-background": "#191c1e",
+                      "surface-container-highest": "#e0e3e5",
+                      "secondary-fixed-dim": "#b9c7e0",
+                      "on-surface": "#191c1e",
+                      "secondary-container": "#d5e3fd",
+                      "inverse-surface": "#2d3133",
+                      "on-tertiary-container": "#a38c6a",
+                      "error-container": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#f7f9fb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-default": "8px",
+                      "gutter": "12px",
+                      "unit": "4px",
+                      "container-padding": "16px",
+                      "sidebar-width": "240px",
+                      "stack-compact": "4px"
+              },
+              "fontFamily": {
+                      "label-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "data-mono": ["JetBrains Mono"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                      "headline-md": ["16px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "data-mono": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-full flex flex-col md:flex-row overflow-hidden">
+<!-- TopAppBar (Mobile Only) -->
+<header class="md:hidden bg-surface dark:bg-surface-container text-primary dark:text-inverse-primary flex justify-between items-center w-full px-gutter h-12 z-40 border-b border-outline-variant dark:border-outline shrink-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">menu</span>
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary tracking-tight">DispatchBoard Lite</span>
+</div>
+<div class="flex items-center gap-gutter">
+<span class="material-symbols-outlined text-secondary dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors p-1 rounded cursor-pointer">notifications</span>
+<span class="material-symbols-outlined text-secondary dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors p-1 rounded cursor-pointer">settings</span>
+<span class="material-symbols-outlined text-secondary dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors p-1 rounded cursor-pointer">help</span>
+</div>
+</header>
+<!-- SideNavBar (Desktop Only) -->
+<nav class="hidden md:flex flex-col h-screen py-container-padding z-50 bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container fixed left-0 top-0 w-sidebar-width border-r border-outline-variant/10 shrink-0">
+<div class="px-container-padding mb-8">
+<h1 class="text-headline-lg font-headline-lg text-on-primary dark:text-on-primary-container">D-Board</h1>
+<p class="text-label-md font-label-md text-on-primary/70 mt-1">Lite Edition</p>
+</div>
+<button class="mx-container-padding mb-6 bg-surface text-primary rounded px-4 py-2 text-label-md font-label-md hover:bg-surface-container-low transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">add</span>
+            New Dispatch
+        </button>
+<div class="flex-1 flex flex-col gap-1 px-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-label-md font-label-md">Operations</span>
+</a>
+<!-- Active State on Queue as it's closest to Field editing context in a dispatch scenario -->
+<a class="flex items-center gap-3 px-3 py-2 rounded bg-secondary-container/10 border-l-4 border-primary-fixed-dim text-on-primary dark:text-on-primary-container translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-weight="fill">reorder</span>
+<span class="text-label-md font-label-md">Queue</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-label-md font-label-md">Teams</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-label-md font-label-md">Insights</span>
+</a>
+</div>
+<div class="mt-auto flex flex-col gap-1 px-2 border-t border-outline-variant/10 pt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 hover:bg-on-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="text-label-md font-label-md">Support</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 hover:bg-on-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span class="text-label-md font-label-md">Logs</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col md:ml-sidebar-width bg-surface-bright h-full overflow-y-auto">
+<!-- Action Toolbar -->
+<div class="bg-surface border-b border-outline-variant px-container-padding py-2 flex items-center justify-between sticky top-0 z-10 shrink-0 h-12">
+<div class="flex items-center gap-2">
+<a class="text-secondary hover:text-primary transition-colors flex items-center" href="#">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<h2 class="text-headline-md font-headline-md text-on-surface">Edit Field Operation</h2>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] uppercase font-label-md px-2 py-0.5 rounded ml-2">ID: FLD-8924</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 text-on-surface-variant bg-surface-container-low px-3 py-1 rounded border border-outline-variant/50">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+<span class="text-body-sm font-body-sm">Unsaved changes</span>
+</div>
+<div class="flex gap-2">
+<button class="px-4 py-1.5 border border-outline-variant rounded bg-surface text-on-surface text-label-md font-label-md hover:bg-surface-container-low transition-colors" type="button">Cancel</button>
+<button class="px-4 py-1.5 rounded bg-primary text-on-primary text-label-md font-label-md hover:bg-primary/90 transition-colors" type="button">Save Changes</button>
+</div>
+</div>
+</div>
+<!-- Form Canvas -->
+<div class="p-container-padding max-w-4xl mx-auto w-full">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6">
+<form class="space-y-6">
+<!-- Section: General Info -->
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-4 border-b border-outline-variant pb-2">General Information</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Job Name -->
+<div class="space-y-1">
+<label class="block text-label-md font-label-md text-on-surface" for="jobName">
+                                    Job Name <span class="text-error">*</span>
+</label>
+<input class="w-full h-8 px-3 py-1 text-body-sm font-body-sm bg-surface border border-error rounded focus:outline-none focus:ring-1 focus:ring-error focus:border-error transition-colors" id="jobName" name="jobName" type="text" value="Fiber Optic Line Repair"/>
+<p class="text-[11px] text-error mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                                    Job Name cannot contain special characters.
+                                </p>
+</div>
+<!-- Location -->
+<div class="space-y-1">
+<label class="block text-label-md font-label-md text-on-surface" for="location">
+                                    Location <span class="text-on-surface-variant font-normal text-[11px] ml-1">(Optional)</span>
+</label>
+<div class="relative">
+<input class="w-full h-8 px-3 py-1 pl-8 text-body-sm font-body-sm bg-surface border border-outline-variant rounded focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-colors" id="location" name="location" type="text" value="Sector 7G, Node Alpha"/>
+<span class="material-symbols-outlined absolute left-2 top-1.5 text-on-surface-variant text-[16px]">location_on</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Assignment & Priority -->
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-4 border-b border-outline-variant pb-2 mt-8">Assignment Details</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Assigned Team -->
+<div class="space-y-1">
+<label class="block text-label-md font-label-md text-on-surface" for="team">
+                                    Assigned Team <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="appearance-none w-full h-8 px-3 py-1 pr-8 text-body-sm font-body-sm bg-surface border border-outline-variant rounded focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-colors" id="team" name="team">
+<option value="alpha">Alpha Response Unit</option>
+<option selected="" value="beta">Beta Maintenance Crew</option>
+<option value="gamma">Gamma Specialists</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1.5 text-on-surface-variant text-[16px] pointer-events-none">arrow_drop_down</span>
+</div>
+</div>
+<!-- Priority -->
+<div class="space-y-2">
+<label class="block text-label-md font-label-md text-on-surface">
+                                    Priority Level <span class="text-error">*</span>
+</label>
+<div class="flex gap-4">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 text-primary bg-surface border-outline-variant focus:ring-primary" name="priority" type="radio" value="low"/>
+<span class="text-body-sm font-body-sm text-on-surface group-hover:text-primary transition-colors">Low</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 text-primary bg-surface border-outline-variant focus:ring-primary" name="priority" type="radio" value="medium"/>
+<span class="text-body-sm font-body-sm text-on-surface group-hover:text-primary transition-colors">Medium</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer group">
+<input checked="" class="w-4 h-4 text-error bg-surface border-outline-variant focus:ring-error" name="priority" type="radio" value="high"/>
+<span class="text-body-sm font-body-sm text-on-surface group-hover:text-error transition-colors font-medium">High</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Description -->
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-4 border-b border-outline-variant pb-2 mt-8">Task Details</h3>
+<div class="space-y-1">
+<label class="block text-label-md font-label-md text-on-surface" for="description">
+                                Operational Description <span class="text-on-surface-variant font-normal text-[11px] ml-1">(Optional)</span>
+</label>
+<textarea class="w-full px-3 py-2 text-body-sm font-body-sm bg-surface border border-outline-variant rounded focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-colors resize-y" id="description" name="description" rows="4">Main trunk line severed during construction. Requires immediate splicing and recalibration of node transmitters.</textarea>
+<div class="flex justify-between items-center mt-1">
+<span class="text-[11px] text-on-surface-variant">Provide clear, actionable details for the field team.</span>
+<span class="text-[11px] text-on-surface-variant font-data-mono">112 / 500 chars</span>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="mt-4 text-center">
+<p class="text-[11px] text-on-surface-variant font-data-mono">Last saved: 2 mins ago by Dispatcher-04</p>
+</div>
+</div>
+</main>
+</body></html>

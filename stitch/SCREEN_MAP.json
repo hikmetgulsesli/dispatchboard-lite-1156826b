@@ -1,0 +1,56 @@
+[
+  {
+    "screenId": "9b12dc198075469ebe9c72852e0fcd62",
+    "name": "Team Assignment - DispatchBoard Lite",
+    "type": "app-screen",
+    "description": "Team Assignment - DispatchBoard Lite screen",
+    "surfaceIds": [
+      "SURF_TEAM_ASSIGNMENT"
+    ]
+  },
+  {
+    "screenId": "75bac523e1854ef9b840b92403ef503f",
+    "name": "Field Operations - DispatchBoard Lite",
+    "type": "app-screen",
+    "description": "Field Operations - DispatchBoard Lite screen",
+    "surfaceIds": [
+      "SURF_FIELD_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "8acfef42eb544bcebd3938f064c900c4",
+    "name": "Queue and Status Management - DispatchBoard Lite",
+    "type": "app-screen",
+    "description": "Queue and Status Management - DispatchBoard Lite screen",
+    "surfaceIds": [
+      "SURF_QUEUE_AND_STATUS_MANAGEMENT"
+    ]
+  },
+  {
+    "screenId": "929e444e29514666a0f3865fbedccbdc",
+    "name": "Field Editor - DispatchBoard Lite",
+    "type": "form",
+    "description": "Field Editor - DispatchBoard Lite screen",
+    "surfaceIds": [
+      "SURF_FIELD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "6c53d806362542fe8c04d680f066b8e6",
+    "name": "Insights - DispatchBoard Lite",
+    "type": "app-screen",
+    "description": "Insights - DispatchBoard Lite screen",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "74dec9e52b034509ba1d5357c355ce42",
+    "name": "Settings and Preferences - DispatchBoard Lite",
+    "type": "settings",
+    "description": "Settings and Preferences - DispatchBoard Lite screen",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  }
+]

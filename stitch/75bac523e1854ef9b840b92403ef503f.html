@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Field Operations - DispatchBoard Lite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#f7f9fb",
+                        "secondary": "#515f74",
+                        "tertiary": "#1e1200",
+                        "on-tertiary-fixed-variant": "#564427",
+                        "primary": "#091426",
+                        "secondary-fixed": "#d5e3fd",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#3a485c",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#bcc7de",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary-container": "#35260c",
+                        "tertiary-fixed": "#fadfb8",
+                        "tertiary-fixed-dim": "#ddc39d",
+                        "on-primary-fixed": "#111c2d",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-container": "#8590a6",
+                        "on-tertiary-fixed": "#271902",
+                        "outline-variant": "#c5c6cd",
+                        "primary-container": "#1e293b",
+                        "inverse-primary": "#bcc7de",
+                        "surface-variant": "#e0e3e5",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eceef0",
+                        "on-error": "#ffffff",
+                        "outline": "#75777d",
+                        "on-secondary-container": "#57657b",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d8e3fb",
+                        "on-primary-fixed-variant": "#3c475a",
+                        "surface-bright": "#f7f9fb",
+                        "surface-tint": "#545f73",
+                        "on-secondary-fixed": "#0d1c2f",
+                        "on-surface-variant": "#45474c",
+                        "on-background": "#191c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary-fixed-dim": "#b9c7e0",
+                        "on-surface": "#191c1e",
+                        "secondary-container": "#d5e3fd",
+                        "inverse-surface": "#2d3133",
+                        "on-tertiary-container": "#a38c6a",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7f9fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-default": "8px",
+                        "gutter": "12px",
+                        "unit": "4px",
+                        "container-padding": "16px",
+                        "sidebar-width": "240px",
+                        "stack-compact": "4px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "data-mono": ["JetBrains Mono"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "headline-md": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "data-mono": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-sm h-screen overflow-hidden flex antialiased">
+<!-- SideNavBar Component -->
+<nav class="hidden md:flex flex-col h-screen py-container-padding z-50 bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container fixed left-0 top-0 w-sidebar-width border-r border-outline-variant/10">
+<!-- Header -->
+<div class="px-container-padding mb-8 flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-headline-md font-bold">D</div>
+<div>
+<h1 class="text-headline-lg font-headline-lg text-on-primary dark:text-on-primary-container">D-Board</h1>
+<p class="text-label-md font-label-md text-on-primary/70 dark:text-on-primary-container/70">Lite Edition</p>
+</div>
+</div>
+<!-- Main Navigation -->
+<div class="flex-1 px-unit space-y-1">
+<!-- Active Tab: Operations -->
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT bg-secondary-container/10 border-l-4 border-primary-fixed-dim text-on-primary dark:text-on-primary-container translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined fill-icon text-[20px]">dashboard</span>
+<span class="text-label-md font-label-md">Operations</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">reorder</span>
+<span class="text-label-md font-label-md">Queue</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-label-md font-label-md">Teams</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">analytics</span>
+<span class="text-label-md font-label-md">Insights</span>
+</a>
+</div>
+<!-- Footer Actions -->
+<div class="px-container-padding mt-auto space-y-4">
+<button class="w-full bg-primary-fixed text-on-primary-fixed hover:bg-primary-fixed-dim transition-colors py-2 px-4 rounded-DEFAULT text-label-md font-label-md flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                New Dispatch
+            </button>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-2 py-1.5 rounded-DEFAULT text-on-primary/70 hover:text-on-primary hover:bg-on-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span class="text-label-md font-label-md">Support</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-1.5 rounded-DEFAULT text-on-primary/70 hover:text-on-primary hover:bg-on-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+<span class="text-label-md font-label-md">Logs</span>
+</a>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col md:ml-[240px] h-screen bg-background">
+<!-- TopAppBar Component -->
+<header class="flex justify-between items-center w-full px-gutter h-12 z-40 bg-surface dark:bg-surface-container border-b border-outline-variant dark:border-outline shrink-0">
+<!-- Mobile Menu & Title -->
+<div class="flex items-center gap-3 md:hidden">
+<button class="p-1 text-secondary hover:bg-surface-container-low rounded">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">DispatchBoard Lite</span>
+</div>
+<!-- Desktop Title (Hidden on mobile as it's in sidebar) -->
+<div class="hidden md:flex items-center">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">Field Operations</span>
+</div>
+<!-- Search Bar (Left aligned per JSON) -->
+<div class="flex-1 max-w-md ml-4 mr-4 hidden sm:block">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-2 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full h-8 pl-8 pr-3 bg-surface-container-low border border-outline-variant rounded-DEFAULT text-body-sm focus:border-primary focus:ring-0 transition-colors" placeholder="Search operations..." type="text"/>
+</div>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-1">
+<button class="p-1.5 text-secondary dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high rounded-DEFAULT transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<button class="p-1.5 text-secondary dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high rounded-DEFAULT transition-colors">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+</button>
+<button class="p-1.5 text-secondary dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high rounded-DEFAULT transition-colors">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-secondary-container border border-outline-variant ml-2 overflow-hidden">
+<!-- Placeholder Profile Image -->
+<div class="w-full h-full bg-surface-variant flex items-center justify-center text-on-surface-variant text-label-md">U</div>
+</div>
+</div>
+</header>
+<!-- Scrollable Content Canvas -->
+<div class="flex-1 overflow-y-auto p-container-padding flex gap-container-padding">
+<!-- Left Column: Metrics & Primary Data -->
+<div class="flex-1 flex flex-col gap-container-padding min-w-0">
+<!-- Metrics Bar -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-stack-default shrink-0">
+<div class="bg-surface-container-lowest border border-outline-variant p-3 rounded-DEFAULT flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">engineering</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-secondary">Active Jobs</p>
+<p class="text-headline-md font-headline-md text-on-surface">142</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-3 rounded-DEFAULT flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-error/10 flex items-center justify-center text-error">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-secondary">Urgent</p>
+<p class="text-headline-md font-headline-md text-on-surface">12</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-3 rounded-DEFAULT flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-secondary">Teams Online</p>
+<p class="text-headline-md font-headline-md text-on-surface">38</p>
+</div>
+</div>
+</div>
+<!-- Action Toolbar & Filters -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT p-2 flex flex-wrap items-center justify-between gap-2 shrink-0">
+<div class="flex items-center gap-2">
+<div class="relative">
+<select class="appearance-none h-8 pl-3 pr-8 bg-surface border border-outline-variant rounded-DEFAULT text-body-sm focus:border-primary focus:ring-0">
+<option>Status: All</option>
+<option>In Progress</option>
+<option>Pending</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[16px]">arrow_drop_down</span>
+</div>
+<div class="w-px h-6 bg-outline-variant mx-1"></div>
+<div class="relative">
+<select class="appearance-none h-8 pl-3 pr-8 bg-surface border border-outline-variant rounded-DEFAULT text-body-sm focus:border-primary focus:ring-0">
+<option>Priority: All</option>
+<option>High</option>
+<option>Normal</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[16px]">arrow_drop_down</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-8 px-3 bg-primary text-on-primary rounded-DEFAULT text-label-md font-label-md flex items-center gap-1 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[16px]">add</span>
+                            Create Job
+                        </button>
+</div>
+</div>
+<!-- Primary Data Table Area -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT flex-1 flex flex-col overflow-hidden min-h-[400px]">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant bg-surface">
+<th class="py-2 px-3 text-label-md font-label-md text-secondary font-medium w-12">ID</th>
+<th class="py-2 px-3 text-label-md font-label-md text-secondary font-medium">Description</th>
+<th class="py-2 px-3 text-label-md font-label-md text-secondary font-medium w-24">Status</th>
+<th class="py-2 px-3 text-label-md font-label-md text-secondary font-medium w-24">Priority</th>
+<th class="py-2 px-3 text-label-md font-label-md text-secondary font-medium w-32">Assignee</th>
+<th class="py-2 px-3 text-label-md font-label-md text-secondary font-medium w-16 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="text-body-sm divide-y divide-outline-variant/50">
+<!-- Row 1: Selected State -->
+<tr class="bg-secondary-container/10 hover:bg-surface-container-low transition-colors cursor-pointer">
+<td class="py-2 px-3 text-data-mono font-data-mono text-secondary">#4819</td>
+<td class="py-2 px-3 font-medium">Substation Alpha Maintenance</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-[#e8f5e9] text-[#1b5e20] text-[11px] font-bold tracking-wide uppercase">In Progress</span>
+</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-[#fff3e0] text-[#e65100] text-[11px] font-bold tracking-wide uppercase">High</span>
+</td>
+<td class="py-2 px-3 text-secondary">Team Bravo</td>
+<td class="py-2 px-3 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer">
+<td class="py-2 px-3 text-data-mono font-data-mono text-secondary">#4820</td>
+<td class="py-2 px-3">Fiber Optic Splice - Sector 7G</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-highest text-secondary text-[11px] font-bold tracking-wide uppercase">Pending</span>
+</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-highest text-secondary text-[11px] font-bold tracking-wide uppercase">Normal</span>
+</td>
+<td class="py-2 px-3 text-secondary">Unassigned</td>
+<td class="py-2 px-3 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer">
+<td class="py-2 px-3 text-data-mono font-data-mono text-secondary">#4821</td>
+<td class="py-2 px-3">Emergency Pipeline Valve Check</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-[#ffebee] text-[#b71c1c] text-[11px] font-bold tracking-wide uppercase">Critical</span>
+</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-[#ffebee] text-[#b71c1c] text-[11px] font-bold tracking-wide uppercase">Urgent</span>
+</td>
+<td class="py-2 px-3 text-secondary">Team Delta</td>
+<td class="py-2 px-3 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer">
+<td class="py-2 px-3 text-data-mono font-data-mono text-secondary">#4822</td>
+<td class="py-2 px-3">Routine Generator Inspection</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-[#e3f2fd] text-[#0d47a1] text-[11px] font-bold tracking-wide uppercase">Dispatched</span>
+</td>
+<td class="py-2 px-3">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-highest text-secondary text-[11px] font-bold tracking-wide uppercase">Low</span>
+</td>
+<td class="py-2 px-3 text-secondary">Team Echo</td>
+<td class="py-2 px-3 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Example Empty State (Hidden by default, shown for demonstration) -->
+<!-- 
+                    <div class="flex-1 flex flex-col items-center justify-center p-8 text-center hidden">
+                        <span class="material-symbols-outlined text-outline-variant text-[48px] mb-4">search_off</span>
+                        <p class="text-headline-md font-headline-md text-on-surface mb-1">No results found</p>
+                        <p class="text-body-sm font-body-sm text-secondary mb-4">Try adjusting your filters or search terms.</p>
+                        <button class="h-8 px-4 bg-surface text-on-surface border border-outline-variant rounded-DEFAULT text-label-md font-label-md hover:bg-surface-container-low transition-colors">Clear Filters</button>
+                    </div>
+                    -->
+</div>
+</div>
+<!-- Right Column: Selected Item Preview Panel -->
+<div class="hidden lg:flex flex-col w-[320px] bg-surface-container-lowest border border-outline-variant rounded-DEFAULT shrink-0 overflow-hidden shadow-sm">
+<!-- Preview Header -->
+<div class="p-3 border-b border-outline-variant bg-surface flex justify-between items-start">
+<div>
+<p class="text-data-mono font-data-mono text-secondary mb-1">JOB #4819</p>
+<h2 class="text-headline-md font-headline-md text-on-surface leading-tight">Substation Alpha Maintenance</h2>
+</div>
+<button class="text-outline hover:text-primary"><span class="material-symbols-outlined text-[20px]">close</span></button>
+</div>
+<!-- Preview Content Scrollable -->
+<div class="flex-1 overflow-y-auto p-4 space-y-5">
+<!-- Status Strip -->
+<div class="flex gap-2">
+<span class="inline-flex items-center px-2 py-1 rounded-sm bg-[#e8f5e9] text-[#1b5e20] text-label-md font-label-md uppercase">In Progress</span>
+<span class="inline-flex items-center px-2 py-1 rounded-sm bg-[#fff3e0] text-[#e65100] text-label-md font-label-md uppercase">High Priority</span>
+</div>
+<!-- Detail Group 1 -->
+<div class="space-y-2">
+<div class="flex flex-col">
+<span class="text-label-md font-label-md text-secondary">Location</span>
+<span class="text-body-sm text-on-surface font-medium">Substation Alpha, Sector 4</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-md font-label-md text-secondary">Assigned Team</span>
+<span class="text-body-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">group</span> Team Bravo
+                            </span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-md font-label-md text-secondary">Reported By</span>
+<span class="text-body-sm text-on-surface">System Diagnostic AI</span>
+</div>
+</div>
+<hr class="border-outline-variant"/>
+<!-- Description -->
+<div>
+<span class="text-label-md font-label-md text-secondary block mb-1">Description</span>
+<p class="text-body-sm text-on-surface-variant leading-relaxed">
+                            Routine scheduled maintenance on primary transformer units. Anomalous heat signatures detected in quadrant B during last sweep. Requires manual inspection and potential thermal pad replacement.
+                        </p>
+</div>
+<!-- Map Placeholder -->
+<div>
+<span class="text-label-md font-label-md text-secondary block mb-1">Coordinates</span>
+<div class="w-full h-32 bg-surface-container-high rounded-DEFAULT border border-outline-variant flex items-center justify-center overflow-hidden relative">
+<div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, #75777d 1px, transparent 0); background-size: 16px 16px;"></div>
+<span class="material-symbols-outlined text-outline text-[32px] z-10">map</span>
+</div>
+</div>
+</div>
+<!-- Preview Footer Actions -->
+<div class="p-3 border-t border-outline-variant bg-surface flex gap-2">
+<button class="flex-1 h-8 bg-surface text-on-surface border border-outline-variant rounded-DEFAULT text-label-md font-label-md hover:bg-surface-container-low transition-colors">Reassign</button>
+<button class="flex-1 h-8 bg-primary text-on-primary rounded-DEFAULT text-label-md font-label-md hover:bg-primary/90 transition-colors">Update Status</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

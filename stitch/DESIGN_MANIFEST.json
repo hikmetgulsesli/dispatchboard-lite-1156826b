@@ -1,0 +1,68 @@
+[
+  {
+    "screenId": "9b12dc198075469ebe9c72852e0fcd62",
+    "title": "Team Assignment - DispatchBoard Lite",
+    "htmlFile": "9b12dc198075469ebe9c72852e0fcd62.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2IzZjQ4ODg3MmM0NDQxMjE4OWFhNDRlYjRmMjU0MWUzEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM5MzE3NTc5NTkwNDYxNjQ4NzYw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/dispatchboard-lite-1156826b/stitch/9b12dc198075469ebe9c72852e0fcd62.html",
+    "surfaceIds": [
+      "SURF_TEAM_ASSIGNMENT"
+    ]
+  },
+  {
+    "screenId": "75bac523e1854ef9b840b92403ef503f",
+    "title": "Field Operations - DispatchBoard Lite",
+    "htmlFile": "75bac523e1854ef9b840b92403ef503f.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzNmZDk2Yjk4NTU4MjQ0ZTdiNzQzZmJlYjZhNWRjODFkEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM5MzE3NTc5NTkwNDYxNjQ4NzYw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/dispatchboard-lite-1156826b/stitch/75bac523e1854ef9b840b92403ef503f.html",
+    "surfaceIds": [
+      "SURF_FIELD_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "8acfef42eb544bcebd3938f064c900c4",
+    "title": "Queue and Status Management - DispatchBoard Lite",
+    "htmlFile": "8acfef42eb544bcebd3938f064c900c4.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2UyZDFkMzM2NmZlYjRiOGFhOGQ4NzExMzIzYzQ3ODdkEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM5MzE3NTc5NTkwNDYxNjQ4NzYw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/dispatchboard-lite-1156826b/stitch/8acfef42eb544bcebd3938f064c900c4.html",
+    "surfaceIds": [
+      "SURF_QUEUE_AND_STATUS_MANAGEMENT"
+    ]
+  },
+  {
+    "screenId": "929e444e29514666a0f3865fbedccbdc",
+    "title": "Field Editor - DispatchBoard Lite",
+    "htmlFile": "929e444e29514666a0f3865fbedccbdc.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzk4YzE1ODhhYmI0ZTQxM2ViMjc1N2MxNGY4MGI3YmI0EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM5MzE3NTc5NTkwNDYxNjQ4NzYw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/dispatchboard-lite-1156826b/stitch/929e444e29514666a0f3865fbedccbdc.html",
+    "surfaceIds": [
+      "SURF_FIELD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "6c53d806362542fe8c04d680f066b8e6",
+    "title": "Insights - DispatchBoard Lite",
+    "htmlFile": "6c53d806362542fe8c04d680f066b8e6.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAzZWIwZjMyNzJjOTRjOWJhODg3NTY2MWMxMTdlYTA0EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM5MzE3NTc5NTkwNDYxNjQ4NzYw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/dispatchboard-lite-1156826b/stitch/6c53d806362542fe8c04d680f066b8e6.html",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "74dec9e52b034509ba1d5357c355ce42",
+    "title": "Settings and Preferences - DispatchBoard Lite",
+    "htmlFile": "74dec9e52b034509ba1d5357c355ce42.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzhkMzZmYjBjNzJjNTQ2ODVhZDhlMjlhYjFlYTk4Zjg5EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM5MzE3NTc5NTkwNDYxNjQ4NzYw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/dispatchboard-lite-1156826b/stitch/74dec9e52b034509ba1d5357c355ce42.html",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  }
+]

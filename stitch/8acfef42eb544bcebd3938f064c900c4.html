@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Queue and Status Management - DispatchBoard Lite</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#f7f9fb",
+                        "secondary": "#515f74",
+                        "tertiary": "#1e1200",
+                        "on-tertiary-fixed-variant": "#564427",
+                        "primary": "#091426",
+                        "secondary-fixed": "#d5e3fd",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#3a485c",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#bcc7de",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary-container": "#35260c",
+                        "tertiary-fixed": "#fadfb8",
+                        "tertiary-fixed-dim": "#ddc39d",
+                        "on-primary-fixed": "#111c2d",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-container": "#8590a6",
+                        "on-tertiary-fixed": "#271902",
+                        "outline-variant": "#c5c6cd",
+                        "primary-container": "#1e293b",
+                        "inverse-primary": "#bcc7de",
+                        "surface-variant": "#e0e3e5",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eceef0",
+                        "on-error": "#ffffff",
+                        "outline": "#75777d",
+                        "on-secondary-container": "#57657b",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d8e3fb",
+                        "on-primary-fixed-variant": "#3c475a",
+                        "surface-bright": "#f7f9fb",
+                        "surface-tint": "#545f73",
+                        "on-secondary-fixed": "#0d1c2f",
+                        "on-surface-variant": "#45474c",
+                        "on-background": "#191c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary-fixed-dim": "#b9c7e0",
+                        "on-surface": "#191c1e",
+                        "secondary-container": "#d5e3fd",
+                        "inverse-surface": "#2d3133",
+                        "on-tertiary-container": "#a38c6a",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7f9fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-default": "8px",
+                        "gutter": "12px",
+                        "unit": "4px",
+                        "container-padding": "16px",
+                        "sidebar-width": "240px",
+                        "stack-compact": "4px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "data-mono": ["JetBrains Mono"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "headline-md": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "data-mono": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-sm text-body-sm h-screen w-screen overflow-hidden flex selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- SideNavBar (Shared Component) -->
+<nav class="hidden md:flex flex-col h-screen py-container-padding z-50 fixed left-0 top-0 w-sidebar-width border-r border-outline-variant/10 bg-primary dark:bg-primary-container">
+<!-- Header -->
+<div class="px-gutter mb-6 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-headline-md text-headline-md">D</div>
+<div>
+<h1 class="text-headline-lg font-headline-lg text-on-primary dark:text-on-primary-container">D-Board</h1>
+<p class="text-label-md font-label-md text-on-primary/70 dark:text-on-primary-container/70">Lite Edition</p>
+</div>
+</div>
+<!-- CTA -->
+<div class="px-gutter mb-6">
+<button class="w-full py-2 bg-primary-fixed text-on-primary-fixed rounded font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                New Dispatch
+            </button>
+</div>
+<!-- Navigation Tabs -->
+<div class="flex-1 flex flex-col gap-1 px-2">
+<!-- Operations (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-label-md font-label-md">Operations</span>
+</a>
+<!-- Queue (Active) -->
+<a class="flex items-center gap-3 px-3 py-2 bg-secondary-container/10 border-l-4 border-primary-fixed-dim text-on-primary dark:text-on-primary-container translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="reorder" data-weight="fill" style="font-variation-settings: 'FILL' 1;">reorder</span>
+<span class="text-label-md font-label-md">Queue</span>
+</a>
+<!-- Teams (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="text-label-md font-label-md">Teams</span>
+</a>
+<!-- Insights (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="text-label-md font-label-md">Insights</span>
+</a>
+</div>
+<!-- Footer Tabs -->
+<div class="flex flex-col gap-1 px-2 mt-auto border-t border-outline-variant/10 pt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span>
+<span class="text-label-md font-label-md">Support</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-primary/70 dark:text-on-primary-container/70 hover:bg-on-primary/10 dark:hover:bg-on-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+<span class="text-label-md font-label-md">Logs</span>
+</a>
+</div>
+</nav>
+<!-- Main Workspace -->
+<div class="flex-1 flex flex-col min-w-0 md:ml-sidebar-width bg-background">
+<!-- TopAppBar (Shared Component) -->
+<header class="flex justify-between items-center w-full px-gutter h-12 z-40 bg-surface dark:bg-surface-container border-b border-outline-variant dark:border-outline shrink-0">
+<!-- Left: Brand/Mobile Nav Trigger & Search -->
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary dark:text-inverse-primary p-1 rounded hover:bg-surface-container-low">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="md:hidden text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">DispatchBoard Lite</span>
+<!-- Search Bar (on_left as per JSON) -->
+<div class="hidden md:flex relative items-center">
+<span class="material-symbols-outlined absolute left-2 text-on-surface-variant text-[18px]">search</span>
+<input class="h-8 pl-8 pr-3 text-body-sm font-body-sm bg-surface-container-lowest border border-outline-variant rounded focus:border-primary focus:ring-0 w-64 placeholder:text-on-surface-variant" placeholder="Search dispatches..." type="text"/>
+</div>
+</div>
+<!-- Right: Trailing Actions & Profile -->
+<div class="flex items-center gap-2">
+<button class="p-1.5 text-secondary dark:text-on-surface-variant rounded hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors" title="notifications">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-1.5 text-secondary dark:text-on-surface-variant rounded hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors" title="settings">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="p-1.5 text-secondary dark:text-on-surface-variant rounded hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors" title="help">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+<div class="h-6 w-[1px] bg-outline-variant mx-1"></div>
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center text-label-md font-label-md cursor-pointer ml-1" title="User profile">
+                    U
+                </div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-auto p-container-padding flex flex-col gap-4">
+<!-- Action Toolbar (Persistent horizontal bar) -->
+<div class="flex items-center justify-between pb-2 border-b border-outline-variant">
+<div class="flex items-center gap-4">
+<h2 class="text-headline-md font-headline-md text-on-surface font-bold">Queue &amp; Status</h2>
+<div class="h-4 w-[1px] bg-outline-variant"></div>
+<div class="flex gap-2">
+<span class="px-2 py-0.5 bg-error-container text-on-error-container rounded text-label-md font-label-md flex items-center gap-1 cursor-pointer">
+<span class="material-symbols-outlined text-[14px]">warning</span> 3 Critical
+                        </span>
+<span class="px-2 py-0.5 bg-surface-variant text-on-surface-variant rounded text-label-md font-label-md cursor-pointer">
+                            12 Active
+                        </span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-8 px-3 bg-surface-container-lowest border border-outline-variant rounded text-body-sm font-body-sm text-on-surface flex items-center gap-2 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[16px]">filter_list</span> Filter
+                    </button>
+<button class="h-8 px-3 bg-surface-container-lowest border border-outline-variant rounded text-body-sm font-body-sm text-on-surface flex items-center gap-2 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[16px]">sort</span> Sort
+                    </button>
+</div>
+</div>
+<!-- Kanban/Lanes Workspace -->
+<div class="flex-1 flex gap-gutter overflow-x-auto pb-2">
+<!-- Lane: Queue -->
+<div class="flex flex-col min-w-[300px] w-full max-w-[360px] bg-surface-container rounded-lg border border-outline-variant/50">
+<div class="p-2 border-b border-outline-variant/50 flex justify-between items-center bg-surface-container-low rounded-t-lg">
+<h3 class="text-label-md font-label-md text-on-surface uppercase tracking-wider">Queue</h3>
+<span class="w-5 h-5 rounded bg-surface-variant text-on-surface-variant flex items-center justify-center text-data-mono font-data-mono text-[10px]">4</span>
+</div>
+<div class="flex-1 p-2 flex flex-col gap-stack-default overflow-y-auto">
+<!-- Task Card 1 (Urgent) -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded flex flex-col p-2 gap-2 hover:bg-surface-bright cursor-grab active:cursor-grabbing transition-colors group">
+<div class="flex justify-between items-start">
+<span class="font-data-mono text-data-mono text-secondary">#DSP-8402</span>
+<span class="bg-error-container text-on-error-container font-label-md text-label-md px-1.5 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">priority_high</span> URGENT
+                                </span>
+</div>
+<div>
+<h4 class="font-body-sm text-body-sm font-semibold text-on-surface truncate">HVAC Failure - Sector 7G</h4>
+<p class="text-data-mono font-data-mono text-on-surface-variant mt-1 truncate">Loc: Industrial Complex Alpha</p>
+</div>
+<div class="flex items-center gap-1 text-error font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[14px]">timer</span> 45m overdue SLA
+                            </div>
+<div class="flex justify-between items-center pt-2 border-t border-outline-variant/30 mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded border border-dashed border-outline text-outline flex items-center justify-center bg-surface-variant">
+<span class="material-symbols-outlined text-[14px]">person_add</span>
+</div>
+<span class="font-label-md text-label-md text-secondary">Unassigned</span>
+</div>
+<button class="opacity-0 group-hover:opacity-100 font-label-md text-label-md text-primary hover:bg-surface-container-low px-2 py-1 rounded transition-all">Assign</button>
+</div>
+</div>
+<!-- Task Card 2 (Normal) -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded flex flex-col p-2 gap-2 hover:bg-surface-bright cursor-grab active:cursor-grabbing transition-colors group">
+<div class="flex justify-between items-start">
+<span class="font-data-mono text-data-mono text-secondary">#DSP-8415</span>
+</div>
+<div>
+<h4 class="font-body-sm text-body-sm font-semibold text-on-surface truncate">Routine Maintenance Check</h4>
+<p class="text-data-mono font-data-mono text-on-surface-variant mt-1 truncate">Loc: Substation Beta</p>
+</div>
+<div class="flex items-center gap-1 text-secondary font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Scheduled: 14:00
+                            </div>
+<div class="flex justify-between items-center pt-2 border-t border-outline-variant/30 mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded border border-dashed border-outline text-outline flex items-center justify-center bg-surface-variant">
+<span class="material-symbols-outlined text-[14px]">person_add</span>
+</div>
+<span class="font-label-md text-label-md text-secondary">Unassigned</span>
+</div>
+<button class="opacity-0 group-hover:opacity-100 font-label-md text-label-md text-primary hover:bg-surface-container-low px-2 py-1 rounded transition-all">Assign</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: En Route -->
+<div class="flex flex-col min-w-[300px] w-full max-w-[360px] bg-surface-container rounded-lg border border-outline-variant/50">
+<div class="p-2 border-b border-outline-variant/50 flex justify-between items-center bg-surface-container-low rounded-t-lg">
+<h3 class="text-label-md font-label-md text-on-surface uppercase tracking-wider">En Route</h3>
+<span class="w-5 h-5 rounded bg-primary text-on-primary flex items-center justify-center text-data-mono font-data-mono text-[10px]">2</span>
+</div>
+<div class="flex-1 p-2 flex flex-col gap-stack-default overflow-y-auto">
+<!-- Task Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded flex flex-col p-2 gap-2 hover:bg-surface-bright transition-colors group">
+<div class="flex justify-between items-start">
+<span class="font-data-mono text-data-mono text-secondary">#DSP-8399</span>
+<span class="bg-surface-variant text-on-surface-variant font-label-md text-label-md px-1.5 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">local_shipping</span> Transit
+                                </span>
+</div>
+<div>
+<h4 class="font-body-sm text-body-sm font-semibold text-on-surface truncate">Network Outage Diagnostics</h4>
+<p class="text-data-mono font-data-mono text-on-surface-variant mt-1 truncate">Loc: Downtown Node</p>
+</div>
+<div class="flex items-center gap-1 text-secondary font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[14px]">near_me</span> ETA: 12 mins
+                            </div>
+<div class="flex justify-between items-center pt-2 border-t border-outline-variant/30 mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-[10px]">T1</div>
+<span class="font-label-md text-label-md text-on-surface">Team Alpha</span>
+</div>
+<button class="font-label-md text-label-md text-primary hover:bg-surface-container-low px-2 py-1 rounded transition-all border border-outline-variant/50">Update</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: On Site -->
+<div class="flex flex-col min-w-[300px] w-full max-w-[360px] bg-surface-container rounded-lg border border-outline-variant/50">
+<div class="p-2 border-b border-outline-variant/50 flex justify-between items-center bg-surface-container-low rounded-t-lg">
+<h3 class="text-label-md font-label-md text-on-surface uppercase tracking-wider">On Site</h3>
+<span class="w-5 h-5 rounded bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center text-data-mono font-data-mono text-[10px]">1</span>
+</div>
+<div class="flex-1 p-2 flex flex-col gap-stack-default overflow-y-auto">
+<!-- Task Card 4 (Blocked) -->
+<div class="bg-surface-container-lowest border-2 border-tertiary-fixed-dim rounded flex flex-col p-2 gap-2 hover:bg-surface-bright transition-colors group relative overflow-hidden">
+<!-- Subtle blocker tint -->
+<div class="absolute inset-0 bg-tertiary-fixed/10 pointer-events-none"></div>
+<div class="flex justify-between items-start relative z-10">
+<span class="font-data-mono text-data-mono text-secondary">#DSP-8380</span>
+<span class="bg-tertiary-container text-on-tertiary-container font-label-md text-label-md px-1.5 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">block</span> BLOCKED
+                                </span>
+</div>
+<div class="relative z-10">
+<h4 class="font-body-sm text-body-sm font-semibold text-on-surface truncate">Generator Installation</h4>
+<p class="text-data-mono font-data-mono text-on-surface-variant mt-1 truncate">Loc: Server Farm Delta</p>
+</div>
+<div class="flex items-start gap-1 text-on-tertiary-fixed-variant font-body-sm text-body-sm bg-tertiary-fixed/20 p-1.5 rounded relative z-10">
+<span class="material-symbols-outlined text-[14px] mt-0.5">info</span>
+<span class="text-[11px] leading-tight">Missing required part: TX-90 Module. Awaiting procurement.</span>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-outline-variant/30 mt-auto relative z-10">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-md text-[10px]">T3</div>
+<span class="font-label-md text-label-md text-on-surface">Team Charlie</span>
+</div>
+<button class="font-label-md text-label-md text-tertiary-container hover:bg-tertiary-fixed/30 px-2 py-1 rounded transition-all border border-tertiary-fixed-dim">Resolve</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: Completed -->
+<div class="flex flex-col min-w-[300px] w-full max-w-[360px] bg-surface-container rounded-lg border border-outline-variant/50 opacity-70 hover:opacity-100 transition-opacity">
+<div class="p-2 border-b border-outline-variant/50 flex justify-between items-center bg-surface-container-low rounded-t-lg">
+<h3 class="text-label-md font-label-md text-on-surface uppercase tracking-wider">Completed</h3>
+<span class="w-5 h-5 rounded bg-surface-variant text-on-surface-variant flex items-center justify-center text-data-mono font-data-mono text-[10px]">12</span>
+</div>
+<div class="flex-1 p-2 flex flex-col gap-stack-default overflow-y-auto">
+<!-- Task Card 5 (Completed) -->
+<div class="bg-surface-container-lowest border border-outline-variant/50 rounded flex flex-col p-2 gap-2 opacity-80">
+<div class="flex justify-between items-start">
+<span class="font-data-mono text-data-mono text-outline line-through">#DSP-8350</span>
+<span class="text-primary font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+</span>
+</div>
+<div>
+<h4 class="font-body-sm text-body-sm text-on-surface-variant truncate">Fiber Optic Splicing</h4>
+</div>
+<div class="flex justify-between items-center pt-2 mt-auto">
+<div class="flex items-center gap-2">
+<div class="w-5 h-5 rounded bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-md text-[9px]">T2</div>
+</div>
+<span class="font-data-mono text-[10px] text-outline">Closed 10:42 AM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
