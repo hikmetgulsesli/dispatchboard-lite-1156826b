@@ -1,0 +1,779 @@
+[
+  {
+    "screenId": "9b12dc198075469ebe9c72852e0fcd62",
+    "title": "Team Assignment - DispatchBoard Lite",
+    "componentName": "TeamAssignmentDispatchboardLite",
+    "file": "src/screens/TeamAssignmentDispatchboardLite.tsx",
+    "buttons": 11,
+    "inputs": 2,
+    "links": 6,
+    "actions": [
+      {
+        "id": "new-dispatch-1",
+        "kind": "button",
+        "label": "New Dispatch",
+        "index": 0
+      },
+      {
+        "id": "menu-2",
+        "kind": "button",
+        "label": "Menu",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "notifications",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "button",
+        "label": "settings",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "button",
+        "label": "help",
+        "index": 4
+      },
+      {
+        "id": "filter-6",
+        "kind": "button",
+        "label": "Filter",
+        "index": 5
+      },
+      {
+        "id": "assign-7",
+        "kind": "button",
+        "label": "Assign",
+        "index": 6
+      },
+      {
+        "id": "move-all-to-alpha-8",
+        "kind": "button",
+        "label": "Move All to Alpha",
+        "index": 7
+      },
+      {
+        "id": "assign-9",
+        "kind": "button",
+        "label": "Assign",
+        "index": 8
+      },
+      {
+        "id": "ping-team-10",
+        "kind": "button",
+        "label": "Ping Team",
+        "index": 9
+      },
+      {
+        "id": "view-all-11",
+        "kind": "button",
+        "label": "View All",
+        "index": 10
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "queue-2",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "teams-3",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "insights-4",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "support-5",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "75bac523e1854ef9b840b92403ef503f",
+    "title": "Field Operations - DispatchBoard Lite",
+    "componentName": "FieldOperationsDispatchboardLite",
+    "file": "src/screens/FieldOperationsDispatchboardLite.tsx",
+    "buttons": 14,
+    "inputs": 1,
+    "links": 6,
+    "actions": [
+      {
+        "id": "new-dispatch-1",
+        "kind": "button",
+        "label": "New Dispatch",
+        "index": 0
+      },
+      {
+        "id": "menu-2",
+        "kind": "button",
+        "label": "Menu",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "button",
+        "label": "Settings",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "button",
+        "label": "Help",
+        "index": 4
+      },
+      {
+        "id": "create-job-6",
+        "kind": "button",
+        "label": "Create Job",
+        "index": 5
+      },
+      {
+        "id": "edit-7",
+        "kind": "button",
+        "label": "Edit",
+        "index": 6
+      },
+      {
+        "id": "edit-8",
+        "kind": "button",
+        "label": "Edit",
+        "index": 7
+      },
+      {
+        "id": "edit-9",
+        "kind": "button",
+        "label": "Edit",
+        "index": 8
+      },
+      {
+        "id": "edit-10",
+        "kind": "button",
+        "label": "Edit",
+        "index": 9
+      },
+      {
+        "id": "clear-filters-11",
+        "kind": "button",
+        "label": "Clear Filters",
+        "index": 10
+      },
+      {
+        "id": "close-12",
+        "kind": "button",
+        "label": "Close",
+        "index": 11
+      },
+      {
+        "id": "reassign-13",
+        "kind": "button",
+        "label": "Reassign",
+        "index": 12
+      },
+      {
+        "id": "update-status-14",
+        "kind": "button",
+        "label": "Update Status",
+        "index": 13
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "queue-2",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "teams-3",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "insights-4",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "support-5",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "8acfef42eb544bcebd3938f064c900c4",
+    "title": "Queue and Status Management - DispatchBoard Lite",
+    "componentName": "QueueAndStatusManagementDispatchboardLite",
+    "file": "src/screens/QueueAndStatusManagementDispatchboardLite.tsx",
+    "buttons": 11,
+    "inputs": 1,
+    "links": 6,
+    "actions": [
+      {
+        "id": "new-dispatch-1",
+        "kind": "button",
+        "label": "New Dispatch",
+        "index": 0
+      },
+      {
+        "id": "menu-2",
+        "kind": "button",
+        "label": "Menu",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "notifications",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "button",
+        "label": "settings",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "button",
+        "label": "help",
+        "index": 4
+      },
+      {
+        "id": "filter-6",
+        "kind": "button",
+        "label": "Filter",
+        "index": 5
+      },
+      {
+        "id": "sort-7",
+        "kind": "button",
+        "label": "Sort",
+        "index": 6
+      },
+      {
+        "id": "assign-8",
+        "kind": "button",
+        "label": "Assign",
+        "index": 7
+      },
+      {
+        "id": "assign-9",
+        "kind": "button",
+        "label": "Assign",
+        "index": 8
+      },
+      {
+        "id": "update-10",
+        "kind": "button",
+        "label": "Update",
+        "index": 9
+      },
+      {
+        "id": "resolve-11",
+        "kind": "button",
+        "label": "Resolve",
+        "index": 10
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "queue-2",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "teams-3",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "insights-4",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "support-5",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "929e444e29514666a0f3865fbedccbdc",
+    "title": "Field Editor - DispatchBoard Lite",
+    "componentName": "FieldEditorDispatchboardLite",
+    "file": "src/screens/FieldEditorDispatchboardLite.tsx",
+    "buttons": 3,
+    "inputs": 5,
+    "links": 7,
+    "actions": [
+      {
+        "id": "new-dispatch-1",
+        "kind": "button",
+        "label": "New Dispatch",
+        "index": 0
+      },
+      {
+        "id": "cancel-2",
+        "kind": "button",
+        "label": "Cancel",
+        "index": 1
+      },
+      {
+        "id": "save-changes-3",
+        "kind": "button",
+        "label": "Save Changes",
+        "index": 2
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "queue-2",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "teams-3",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "insights-4",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "support-5",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "arrow-back-7",
+        "kind": "link",
+        "label": "Arrow Back",
+        "href": "#",
+        "index": 6
+      }
+    ]
+  },
+  {
+    "screenId": "6c53d806362542fe8c04d680f066b8e6",
+    "title": "Insights - DispatchBoard Lite",
+    "componentName": "InsightsDispatchboardLite",
+    "file": "src/screens/InsightsDispatchboardLite.tsx",
+    "buttons": 13,
+    "inputs": 0,
+    "links": 10,
+    "actions": [
+      {
+        "id": "notifications-1",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 0
+      },
+      {
+        "id": "settings-2",
+        "kind": "button",
+        "label": "Settings",
+        "index": 1
+      },
+      {
+        "id": "new-dispatch-3",
+        "kind": "button",
+        "label": "New Dispatch",
+        "index": 2
+      },
+      {
+        "id": "filter-insights-4",
+        "kind": "button",
+        "label": "Filter Insights",
+        "index": 3
+      },
+      {
+        "id": "export-summary-5",
+        "kind": "button",
+        "label": "Export Summary",
+        "index": 4
+      },
+      {
+        "id": "retry-connection-6",
+        "kind": "button",
+        "label": "Retry Connection",
+        "index": 5
+      },
+      {
+        "id": "pie-7",
+        "kind": "button",
+        "label": "Pie",
+        "index": 6
+      },
+      {
+        "id": "bar-8",
+        "kind": "button",
+        "label": "Bar",
+        "index": 7
+      },
+      {
+        "id": "re-route-9",
+        "kind": "button",
+        "label": "Re-route",
+        "index": 8
+      },
+      {
+        "id": "dismiss-10",
+        "kind": "button",
+        "label": "Dismiss",
+        "index": 9
+      },
+      {
+        "id": "ping-unit-11",
+        "kind": "button",
+        "label": "Ping Unit",
+        "index": 10
+      },
+      {
+        "id": "dismiss-12",
+        "kind": "button",
+        "label": "Dismiss",
+        "index": 11
+      },
+      {
+        "id": "auto-assign-13",
+        "kind": "button",
+        "label": "Auto-Assign",
+        "index": 12
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "queue-2",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "teams-3",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "insights-4",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "support-5",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "ops-7",
+        "kind": "link",
+        "label": "Ops",
+        "href": "#",
+        "index": 6
+      },
+      {
+        "id": "queue-8",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 7
+      },
+      {
+        "id": "insights-9",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 8
+      },
+      {
+        "id": "teams-10",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 9
+      }
+    ]
+  },
+  {
+    "screenId": "74dec9e52b034509ba1d5357c355ce42",
+    "title": "Settings and Preferences - DispatchBoard Lite",
+    "componentName": "SettingsAndPreferencesDispatchboardLite",
+    "file": "src/screens/SettingsAndPreferencesDispatchboardLite.tsx",
+    "buttons": 14,
+    "inputs": 3,
+    "links": 10,
+    "actions": [
+      {
+        "id": "new-dispatch-1",
+        "kind": "button",
+        "label": "New Dispatch",
+        "index": 0
+      },
+      {
+        "id": "logout-2",
+        "kind": "button",
+        "label": "Logout",
+        "index": 1
+      },
+      {
+        "id": "menu-3",
+        "kind": "button",
+        "label": "Menu",
+        "index": 2
+      },
+      {
+        "id": "notifications-4",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "button",
+        "label": "Help",
+        "index": 4
+      },
+      {
+        "id": "close-6",
+        "kind": "button",
+        "label": "Close",
+        "index": 5
+      },
+      {
+        "id": "delete-filter-7",
+        "kind": "button",
+        "label": "Delete Filter",
+        "index": 6
+      },
+      {
+        "id": "delete-filter-8",
+        "kind": "button",
+        "label": "Delete Filter",
+        "index": 7
+      },
+      {
+        "id": "compact-9",
+        "kind": "button",
+        "label": "Compact",
+        "index": 8
+      },
+      {
+        "id": "comfortable-10",
+        "kind": "button",
+        "label": "Comfortable",
+        "index": 9
+      },
+      {
+        "id": "reset-to-defaults-11",
+        "kind": "button",
+        "label": "Reset to Defaults",
+        "index": 10
+      },
+      {
+        "id": "export-config-12",
+        "kind": "button",
+        "label": "Export Config",
+        "index": 11
+      },
+      {
+        "id": "retry-connection-13",
+        "kind": "button",
+        "label": "Retry Connection",
+        "index": 12
+      },
+      {
+        "id": "save-preferences-14",
+        "kind": "button",
+        "label": "Save Preferences",
+        "index": 13
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "queue-2",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "teams-3",
+        "kind": "link",
+        "label": "Teams",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "insights-4",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "support-5",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logs-6",
+        "kind": "link",
+        "label": "Logs",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "settings-7",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 6
+      },
+      {
+        "id": "ops-8",
+        "kind": "link",
+        "label": "Ops",
+        "href": "#",
+        "index": 7
+      },
+      {
+        "id": "queue-9",
+        "kind": "link",
+        "label": "Queue",
+        "href": "#",
+        "index": 8
+      },
+      {
+        "id": "settings-10",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 9
+      }
+    ]
+  }
+]

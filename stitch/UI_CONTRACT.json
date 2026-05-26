@@ -1,0 +1,1556 @@
+[
+  {
+    "screenId": "9b12dc198075469ebe9c72852e0fcd62",
+    "screenTitle": "Team Assignment - DispatchBoard Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 121
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 183
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 186
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 235
+      },
+      {
+        "type": "button",
+        "label": "Move All to Alpha",
+        "line": 258
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 287
+      },
+      {
+        "type": "button",
+        "label": "Ping Team",
+        "line": 309
+      },
+      {
+        "type": "button",
+        "label": "View All",
+        "line": 322
+      },
+      {
+        "type": "input",
+        "label": "Search...",
+        "inputType": "text",
+        "placeholder": "Search...",
+        "line": 176
+      },
+      {
+        "type": "input",
+        "label": "Search teams or jobs...",
+        "inputType": "text",
+        "placeholder": "Search teams or jobs...",
+        "line": 204
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 231
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 282
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 157
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 121
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 183
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 186
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 235
+      },
+      {
+        "type": "button",
+        "label": "Move All to Alpha",
+        "line": 258
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 287
+      },
+      {
+        "type": "button",
+        "label": "Ping Team",
+        "line": 309
+      },
+      {
+        "type": "button",
+        "label": "View All",
+        "line": 322
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search...",
+        "inputType": "text",
+        "placeholder": "Search...",
+        "line": 176
+      },
+      {
+        "type": "input",
+        "label": "Search teams or jobs...",
+        "inputType": "text",
+        "placeholder": "Search teams or jobs...",
+        "line": 204
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 231
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 282
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 21,
+    "requiresRouter": false,
+    "requiresDragDrop": true
+  },
+  {
+    "screenId": "75bac523e1854ef9b840b92403ef503f",
+    "screenTitle": "Field Operations - DispatchBoard Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 122
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 126
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 141
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 181
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "Create Job",
+        "line": 252
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 285
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 300
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 315
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 330
+      },
+      {
+        "type": "button",
+        "label": "Clear Filters",
+        "line": 342
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 355
+      },
+      {
+        "type": "button",
+        "label": "Reassign",
+        "line": 400
+      },
+      {
+        "type": "button",
+        "label": "Update Status",
+        "line": 401
+      },
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 176
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 234
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 243
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 122
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 126
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 150
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 141
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 181
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "Create Job",
+        "line": 252
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 285
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 300
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 315
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 330
+      },
+      {
+        "type": "button",
+        "label": "Clear Filters",
+        "line": 342
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 355
+      },
+      {
+        "type": "button",
+        "label": "Reassign",
+        "line": 400
+      },
+      {
+        "type": "button",
+        "label": "Update Status",
+        "line": 401
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 176
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 234
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 243
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 23,
+    "requiresRouter": false,
+    "requiresDragDrop": true
+  },
+  {
+    "screenId": "8acfef42eb544bcebd3938f064c900c4",
+    "screenTitle": "Queue and Status Management - DispatchBoard Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 142
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 147
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 185
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "sort",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 253
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 275
+      },
+      {
+        "type": "button",
+        "label": "Update",
+        "line": 307
+      },
+      {
+        "type": "button",
+        "label": "Resolve",
+        "line": 342
+      },
+      {
+        "type": "input",
+        "label": "Search dispatches...",
+        "inputType": "text",
+        "placeholder": "Search dispatches...",
+        "line": 177
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 142
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 147
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 158
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 185
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "sort",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 253
+      },
+      {
+        "type": "button",
+        "label": "Assign",
+        "line": 275
+      },
+      {
+        "type": "button",
+        "label": "Update",
+        "line": 307
+      },
+      {
+        "type": "button",
+        "label": "Resolve",
+        "line": 342
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search dispatches...",
+        "inputType": "text",
+        "placeholder": "Search dispatches...",
+        "line": 177
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 18,
+    "requiresRouter": false,
+    "requiresDragDrop": true
+  },
+  {
+    "screenId": "929e444e29514666a0f3865fbedccbdc",
+    "screenTitle": "Field Editor - DispatchBoard Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 147
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "arrow_back",
+        "href": "#",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 129
+      },
+      {
+        "type": "button",
+        "label": "Cancel",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "Save Changes",
+        "line": 181
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 198
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 210
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 241
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 245
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 249
+      },
+      {
+        "type": "input",
+        "label": "textarea",
+        "inputType": "textarea",
+        "line": 263
+      },
+      {
+        "type": "form",
+        "label": "form",
+        "line": 188
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 147
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 153
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "arrow_back",
+        "href": "#",
+        "line": 168
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 129
+      },
+      {
+        "type": "button",
+        "label": "Cancel",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "Save Changes",
+        "line": 181
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 198
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 210
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 241
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 245
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 249
+      },
+      {
+        "type": "input",
+        "label": "textarea",
+        "inputType": "textarea",
+        "line": 263
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 18,
+    "requiresRouter": false,
+    "requiresDragDrop": true
+  },
+  {
+    "screenId": "6c53d806362542fe8c04d680f066b8e6",
+    "screenTitle": "Insights - DispatchBoard Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 162
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 169
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 173
+      },
+      {
+        "type": "link",
+        "label": "Ops",
+        "href": "#",
+        "line": 355
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 359
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 363
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 367
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 123
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 143
+      },
+      {
+        "type": "button",
+        "label": "Filter Insights",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "Export Summary",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "Retry Connection",
+        "line": 237
+      },
+      {
+        "type": "button",
+        "label": "Pie",
+        "line": 251
+      },
+      {
+        "type": "button",
+        "label": "Bar",
+        "line": 252
+      },
+      {
+        "type": "button",
+        "label": "Re-route",
+        "line": 317
+      },
+      {
+        "type": "button",
+        "label": "Dismiss",
+        "line": 318
+      },
+      {
+        "type": "button",
+        "label": "Ping Unit",
+        "line": 330
+      },
+      {
+        "type": "button",
+        "label": "Dismiss",
+        "line": 331
+      },
+      {
+        "type": "button",
+        "label": "Auto-Assign",
+        "line": 343
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 162
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 169
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 173
+      },
+      {
+        "type": "link",
+        "label": "Ops",
+        "href": "#",
+        "line": 355
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 359
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 363
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 367
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 123
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 143
+      },
+      {
+        "type": "button",
+        "label": "Filter Insights",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "Export Summary",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "Retry Connection",
+        "line": 237
+      },
+      {
+        "type": "button",
+        "label": "Pie",
+        "line": 251
+      },
+      {
+        "type": "button",
+        "label": "Bar",
+        "line": 252
+      },
+      {
+        "type": "button",
+        "label": "Re-route",
+        "line": 317
+      },
+      {
+        "type": "button",
+        "label": "Dismiss",
+        "line": 318
+      },
+      {
+        "type": "button",
+        "label": "Ping Unit",
+        "line": 330
+      },
+      {
+        "type": "button",
+        "label": "Dismiss",
+        "line": 331
+      },
+      {
+        "type": "button",
+        "label": "Auto-Assign",
+        "line": 343
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 23,
+    "requiresRouter": false,
+    "requiresDragDrop": true
+  },
+  {
+    "screenId": "74dec9e52b034509ba1d5357c355ce42",
+    "screenTitle": "Settings and Preferences - DispatchBoard Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 117
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 129
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "Ops",
+        "href": "#",
+        "line": 355
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 359
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 364
+      },
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 112
+      },
+      {
+        "type": "button",
+        "label": "logout",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 173
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 194
+      },
+      {
+        "type": "button",
+        "label": "Delete Filter",
+        "line": 234
+      },
+      {
+        "type": "button",
+        "label": "Delete Filter",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "Compact",
+        "line": 265
+      },
+      {
+        "type": "button",
+        "label": "Comfortable",
+        "line": 268
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 331
+      },
+      {
+        "type": "button",
+        "label": "Export Config",
+        "line": 335
+      },
+      {
+        "type": "button",
+        "label": "Retry Connection",
+        "line": 341
+      },
+      {
+        "type": "button",
+        "label": "Preferences",
+        "line": 344
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 210
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 280
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 301
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 310
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 319
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 117
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Teams",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 129
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Logs",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "Ops",
+        "href": "#",
+        "line": 355
+      },
+      {
+        "type": "link",
+        "label": "Queue",
+        "href": "#",
+        "line": 359
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 364
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "New Dispatch",
+        "line": 112
+      },
+      {
+        "type": "button",
+        "label": "logout",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 173
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 194
+      },
+      {
+        "type": "button",
+        "label": "Delete Filter",
+        "line": 234
+      },
+      {
+        "type": "button",
+        "label": "Delete Filter",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "Compact",
+        "line": 265
+      },
+      {
+        "type": "button",
+        "label": "Comfortable",
+        "line": 268
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 331
+      },
+      {
+        "type": "button",
+        "label": "Export Config",
+        "line": 335
+      },
+      {
+        "type": "button",
+        "label": "Retry Connection",
+        "line": 341
+      },
+      {
+        "type": "button",
+        "label": "Preferences",
+        "line": 344
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 210
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 280
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 301
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 310
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 319
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 29,
+    "requiresRouter": false,
+    "requiresDragDrop": true
+  }
+]
